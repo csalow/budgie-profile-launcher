@@ -1,0 +1,21 @@
+# Secrets und lokale Umgebung
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Sonstiges
+*.log
+.DS_Store

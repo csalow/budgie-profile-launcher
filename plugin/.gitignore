@@ -1,0 +1,4 @@
+# Wird von scripts/install-dev.sh aus BudgieProfileLauncher.plugin.in erzeugt,
+# passend zur Budgie-Version (Loader python3 für 24.04, python für 26.04).
+BudgieProfileLauncher.plugin
+__pycache__/

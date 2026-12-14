@@ -1,0 +1,9 @@
+[Plugin]
+Loader=@LOADER@
+Module=budgie_profile_launcher
+Name=Browser Profile Launcher
+Description=Browserprofile von Chrome, Firefox und Brave auflisten und starten
+Authors=Christian Salow
+Copyright=© 2026 Christian Salow
+Website=https://github.com/csalow/budgie-profile-launcher
+Icon=web-browser-symbolic

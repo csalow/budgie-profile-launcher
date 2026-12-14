@@ -1,0 +1,13 @@
+[project]
+name = "budgie-profile-launcher"
+version = "0.1.0"
+description = "Budgie-Applet, das Browserprofile auflistet und startet"
+requires-python = ">=3.11"
+license = "GPL-2.0-or-later"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["plugin"]
+testpaths = ["tests"]
